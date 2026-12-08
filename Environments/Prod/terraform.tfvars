@@ -122,8 +122,8 @@ vm = {
         managed_disk_type = "Standard_LRS"
 
         computer_name  = "frontmachine"
-        admin_username = "naruto"
-        admin_password = "Admin@Admin123"      
+        admin_username = "admin"
+        admin_password = "Admin123"      
 
         disable_password_authentication = false
     }
@@ -160,8 +160,8 @@ vm = {
 
 
         computer_name  = "Backmachine"
-        admin_username = "naruto"
-        admin_password = "Admin@Admin123"
+        admin_username = "admin"
+        admin_password = "Admin123"
 
         disable_password_authentication = false
     }
